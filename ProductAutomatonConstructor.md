@@ -1,7 +1,7 @@
 This class is our main data generator.
 
 How its construct() method is structured:
-basically it's made of three for loops.
+basically it's split in two substeps with a total of three nested loops.
 
 ---
 At first we loop over every QueryEdge and TransducerEdge. 
